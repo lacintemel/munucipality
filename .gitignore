@@ -2,3 +2,5 @@ node_modules
 # Ignore environment files containing secrets
 backend/.env
 .env
+.env.*
+!.env.example
